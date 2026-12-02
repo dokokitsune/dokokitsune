@@ -29,7 +29,7 @@
 
 ###
 
-<p align="left">I am from San Gabriel, California and I have recently graduated from California State University, Los Angeles with a Bachelor's of Science in Computer Science. I love CI/CD pipelines, Kubernetes and infrastructure and making sure that they are efficient and reliable.<br><br>Currently, I host a 6 node Kubernetes cluster on my VM home server with Incus as my hypervisor. My cluster is managed by FluxCD, my favorite GitOps tool for the platform, and host various applications like Hashicorp Vault, Cilium as an CNI, and a CSI driver called Democratic CSI to utilize my TrueNAS instance as PVC storage. My first Kubernetes project was with K3s where I hosted my portfolio website and created a CI/CD pipeline where I synced deployments with its Github repository with Github Actions, GHCR and FluxCD. All my Kubernetes, CI/CD, and AWS knowledge is mostly self-taught and I am very passionate with all the projects I work one. <br><br>Currently I am looking for DevOps, Cloud, or Site Reliability Engineer Positions.</p>
+<p align="left">I'm a DevOps Engineer at Apollo Global Management and a Computer Science graduate from California State University, Los Angeles (Cal State LA). I specialize in cloud infrastructure, CI/CD automation, and observability across AWS and Azure AKS using Terraform, OpenTofu, Ansible, and Datadog, and I hold the AWS Certified Solutions Architect – Associate certification.<br><br>Outside of work, I love tinkering and building reliable systems from the ground up. In my living room, I run a 4-node Kubernetes homelab cluster on Talos Linux with Flux CD, Cilium, and Grafana, and manage my machines declaratively with NixOS.</p>
 
 
 
@@ -42,7 +42,7 @@
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="amazonwebservices logo"  />
+  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="aws logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
